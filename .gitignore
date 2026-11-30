@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 依赖（node_modules 可能是符号链接，两种写法都保留）
+node_modules
+node_modules/
+
+# 构建产物
+dist
+dist/
+unpackage/
+.hbuilderx/
+
+# 密钥与证书（绝不入库）
+*.keystore
+*.jks
+*.p12
+签名证书/
+**/签名证书/
+
+.DS_Store
+*.local
+
+# Editor directories and files
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
